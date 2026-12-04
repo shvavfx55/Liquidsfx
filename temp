@@ -1,0 +1,18 @@
+{
+  "id": "my-new-extension-v1",
+  "active": false,
+  "badge": "NEW EXTENSION",
+  "date": "2026-12-05",
+  "title": "Media Downloader Pro is Out!",
+  "description": "Download and organize video/audio clips straight into Premiere Pro with a Liquid Glass UI.",
+  "highlights": [
+    "1-click timeline import for Premiere Pro & After Effects",
+    "Liquid Glass UI with custom RGB themes"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/shvavfx55/Liquidsfx/main/banner.png",
+  "ctaLabel": "Download Extension",
+  "ctaUrl": "https://github.com/shvavfx55/YourNewRepo/releases/latest",
+  "secondaryLabel": "Watch Demo",
+  "secondaryUrl": "https://www.youtube.com/@Shiva.Vfx55",
+  "expiresAt": ""
+}
