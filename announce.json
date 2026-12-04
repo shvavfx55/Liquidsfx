@@ -1,9 +1,9 @@
 {
   "id": "my-new-extension-v1",
-  "active": false,
+  "active": true,
   "badge": "NEW EXTENSION",
   "date": "2026-12-05",
-  "title": "Media Downloader Pro is Out!",
+  "title": "HELLO GUYS",
   "description": "Download and organize video/audio clips straight into Premiere Pro with a Liquid Glass UI.",
   "highlights": [
     "1-click timeline import for Premiere Pro & After Effects",
