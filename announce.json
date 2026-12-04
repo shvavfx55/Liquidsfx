@@ -1,13 +1,13 @@
 {
-  "id": "my-new-extension-v33",
+  "id": "my-new-extension-v1",
   "active": false,
-  "badge": "NEW EXTENSION 2",
-  "date": "2026-02-05",
-  "title": "Abul GANDU HAI",
-  "description": "1 Download and organize video/audio clips straight into Premiere Pro with a Liquid Glass UI.",
+  "badge": "NEW EXTENSION",
+  "date": "2026-12-05",
+  "title": "Media Downloader Pro is Out!",
+  "description": "Download and organize video/audio clips straight into Premiere Pro with a Liquid Glass UI.",
   "highlights": [
-    "ABDHUL",
-    "BOMBER"
+    "1-click timeline import for Premiere Pro & After Effects",
+    "Liquid Glass UI with custom RGB themes"
   ],
   "imageUrl": "https://raw.githubusercontent.com/shvavfx55/Liquidsfx/main/banner.png",
   "ctaLabel": "Download Extension",
