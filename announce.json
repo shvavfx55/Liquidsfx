@@ -1,15 +1,19 @@
 {
-  "id": "announcement-2026-12-05",
-  "active": false,
-  "badge": "ANNOUNCEMENT",
-  "date": "2026-12-05",
-  "title": "HELLO",
-  "description": "Give Your Feedback To Improve",
-  "highlights": [],
+  "id": "media-downloader-pro-v1-8-0",
+  "active": true,
+  "badge": "EXTENSION UPDATE • v1.8.0",
+  "date": "2026-12-06",
+  "title": "Media Downloader Pro v1.8.0 is Live!",
+  "description": "A new update for Media Downloader Pro is available. If you didn't get the update automatically, download v1.8.0 directly below.",
+  "highlights": [
+    "Direct download for Media Downloader Pro v1.8.0",
+    "Extract the ZIP, close Premiere Pro / After Effects, and run the installer",
+    "Full Liquid Glass UI & smooth panel resizing"
+  ],
   "imageUrl": "",
-  "ctaLabel": "",
-  "ctaUrl": "",
-  "secondaryLabel": "",
-  "secondaryUrl": "",
+  "ctaLabel": "Download v1.8.0 ZIP",
+  "ctaUrl": "https://github.com/shvavfx55/media-downloader-pro/releases/download/v1.8.0/MediaDownloaderPro-v1.8.0.zip",
+  "secondaryLabel": "View Release",
+  "secondaryUrl": "https://github.com/shvavfx55/media-downloader-pro/releases/tag/v1.8.0",
   "expiresAt": ""
 }
